@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# pytest и артефакты прогонов
+.pytest_cache/
+.coverage
+htmlcov/
+reports/
+screenshots/
+allure-results/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Операционная система
+.DS_Store
+Thumbs.db
